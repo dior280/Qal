@@ -3,225 +3,477 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VISIT TOKIO — Travel & Tours</title>
+    <title>Your Dream Vacation Awaits - Star Travels</title>
+    <!-- CSS faylni ulash -->
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Sarlavha, qo'lyozma va menyu shriftlari -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome ikonkalar uchun -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-    <!-- 1. Hero & Header -->
-    <header id="top" class="hero-section">
+    <!-- 1. Header va Hero bo'limi -->
+    <header class="hero-header">
+        <!-- Yuqori navigatsiya va aloqa qismi -->
         <div class="top-bar">
-            <a href="#top" class="brand-logo">
-                <span class="red-circle" aria-hidden="true"></span>
-                <span class="brand-text">TRAVEL</span>
-            </a>
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
 
-            <nav class="main-nav" aria-label="Primary Navigation">
-                <a href="#tours">ПОПУЛЯРНЫЕ ТУРЫ</a>
-                <a href="#matsuri">СЕРВИС</a>
-                <a href="#tours">ТУРЫ</a>
-                <a href="#gallery">ГАЛЕРЕЯ</a>
-                <a href="#inspire">ОТЗЫВЫ</a>
-                <a href="#contacts">КОНТАКТЫ</a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
             </nav>
 
-            <button type="button" class="search-icon-btn" aria-label="Search">
-                <i class="fas fa-search"></i>
-            </button>
+            <div class="contact-info">
+                <a href="tel:+1334445623"><i class="fas fa-phone-alt"></i> +1 334 445 623</a>
+                <a href="mailto:contact@startravels.com"><i class="far fa-envelope"></i> contact@startravels.com</a>
+            </div>
         </div>
 
-        <div class="hero-content-wrap">
-            <div class="hero-left">
-                <p class="hero-kicker">A CITY WITH AN INCREDIBLE<br>HISTORY</p>
-                <h1 class="hero-title">VISIT<br>TOKIO</h1>
+        <!-- O'rta matnlar va qidiruv paneli -->
+        <div class="hero-content">
+            <h1>Your Dream Vacation Awaits</h1>
+            <p class="subtitle">Explore the World with us.</p>
 
-                <div class="hero-action-icons">
-                    <a href="#tours" class="hero-badge-btn" aria-label="Temples and Tours"><i class="fas fa-torii-gate"></i></a>
-                    <a href="#matsuri" class="hero-badge-btn" aria-label="Featured Experiences"><i class="fas fa-star"></i></a>
+            <!-- Qidiruv shakli (Search Widget) -->
+            <div class="search-box">
+                <div class="search-tabs">
+                    <button type="button" class="tab active">FLIGHTS</button>
+                    <button type="button" class="tab">HOTELS</button>
+                    <button type="button" class="tab">TOURS</button>
                 </div>
-            </div>
 
-            <div class="hero-right-counter" aria-label="Slide Indicator">
-                <span class="slide-active">03</span>
-                <span class="slide-item">04</span>
-                <span class="slide-item">05</span>
-            </div>
-        </div>
+                <form class="search-form">
+                    <div class="input-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <select>
+                            <option value="">From</option>
+                            <option value="tashkent">Tashkent</option>
+                            <option value="london">London</option>
+                        </select>
+                    </div>
 
-        <div class="hero-bottom-cta">
-            <a href="#tours" class="details-link">
-                <span>ПОДРОБНЕЕ</span>
-                <span class="arrow-circle"><i class="fas fa-long-arrow-alt-right"></i></span>
-            </a>
+                    <div class="input-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <select>
+                            <option value="">To</option>
+                            <option value="maldives">Maldives</option>
+                            <option value="bali">Bali</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="text" placeholder="Departure Date" onfocus="(this.type='date')" onblur="(this.type='text')">
+                    </div>
+
+                    <div class="input-group">
+                        <i class="far fa-calendar-alt"></i>
+                        <input type="text" placeholder="Return Date" onfocus="(this.type='date')" onblur="(this.type='text')">
+                    </div>
+
+                    <div class="input-group no-border">
+                        <i class="far fa-calendar-check"></i>
+                        <select>
+                            <option value="">Traveller(s), Class</option>
+                            <option value="1-eco">1 Adult, Economy</option>
+                            <option value="2-bus">2 Adults, Business</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
         </div>
     </header>
 
-    <!-- 2. Popular Tours Section -->
-    <section id="tours" class="tours-section">
-        <div class="container">
-            <div class="section-header-center">
-                <p class="section-sub">ПОЛУЧИТЕ НЕЗАБЫВАЕМЫЕ ЭМОЦИИ</p>
-                <h2>ПОПУЛЯРНЫЕ ТУРЫ</h2>
-            </div>
+    <!-- 2. Popular Destinations bo'limi -->
+    <section class="destinations-section">
+        <h2 class="section-title">Popular Destinations</h2>
 
-            <div class="tours-carousel">
-                <button type="button" class="carousel-arrow prev-arrow" aria-label="Previous Tour">
-                    <i class="fas fa-arrow-left"></i>
-                </button>
+        <div class="slider-wrapper">
+            <!-- Chapga o'tkazish tugmasi -->
+            <button type="button" class="slider-btn prev-btn" aria-label="Previous">
+                <i class="fas fa-chevron-left"></i>
+            </button>
 
-                <div class="tours-grid">
-                    <article class="tour-card side-card">
-                        <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=600&q=80" alt="Tour No 1">
-                        <div class="tour-card-overlay">
-                            <h3>ТУР №1</h3>
-                            <p>Традиции и прогулки по старинным улочкам</p>
+            <!-- Kartochkalar konteyneri -->
+            <div class="cards-grid">
+                
+                <!-- 1-kartochka: Venice -->
+                <div class="dest-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=600&q=80" alt="Venice Rialto Bridge">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-info">
+                            <h3>Venice</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
                         </div>
-                    </article>
-
-                    <article class="tour-card center-card">
-                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Tour No 2">
-                        <div class="tour-card-overlay">
-                            <h3>ТУР №2</h3>
-                            <p>Погрузитесь в атмосферу древних замков и садов</p>
+                        <div class="card-price">
+                            <span class="amount">$199</span>
+                            <span class="per">per Person</span>
                         </div>
-                    </article>
-
-                    <article class="tour-card side-card">
-                        <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=600&q=80" alt="Tour No 3">
-                        <div class="tour-card-overlay">
-                            <h3>ТУР №3</h3>
-                            <p>Цветение сакуры и современный ритм города</p>
-                        </div>
-                    </article>
+                    </div>
                 </div>
 
-                <button type="button" class="carousel-arrow next-arrow" aria-label="Next Tour">
-                    <i class="fas fa-arrow-right"></i>
-                </button>
+                <!-- 2-kartochka: San Paolo -->
+                <div class="dest-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=600&q=80" alt="San Paolo Beach Aerial">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-info">
+                            <h3>San Paolo</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+                        <div class="card-price">
+                            <span class="amount">$249</span>
+                            <span class="per">per Person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3-kartochka: Barbados -->
+                <div class="dest-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=600&q=80" alt="Barbados Cruise Port">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-info">
+                            <h3>Barbados</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+                        <div class="card-price">
+                            <span class="amount">$299</span>
+                            <span class="per">per Person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4-kartochka: Cyprus -->
+                <div class="dest-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=80" alt="Cyprus Seaside Cafe">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-info">
+                            <h3>Cyprus</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+                        <div class="card-price">
+                            <span class="amount">$239</span>
+                            <span class="per">per Person</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- O'ngga o'tkazish tugmasi -->
+            <button type="button" class="slider-btn next-btn" aria-label="Next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- 3. Haqiqiy Video Banner bo'limi -->
+    <section class="video-banner-section">
+        <!-- Orqa fonda turadigan rasm -->
+        <img class="video-poster" src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1920&q=80" alt="Island Bay">
+
+        <!-- Tugma bosilganda ishga tushadigan haqiqiy HTML5 video -->
+        <video id="realTravelVideo" class="real-video" controls playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-city-traffic-by-the-sea-41566-large.mp4" type="video/mp4">
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+            Sizning brauzeringiz videoni qo'llab-quvvatlamaydi.
+        </video>
+
+        <!-- O'rtadagi Play tugmasi -->
+        <button type="button" id="playVideoBtn" class="play-video-btn" aria-label="Play Video">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 6 16 12 9 18"></polyline>
+            </svg>
+        </button>
+    </section>
+
+    <!-- 4. Why Us? bo'limi -->
+    <section class="why-us-section">
+        <h2 class="why-us-title">Why Us?</h2>
+
+        <div class="why-us-grid">
+            <!-- 1-kartochka: GUARANTEE -->
+            <div class="why-card">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <polygon points="12 18 6.5 9 17.5 9"></polygon>
+                    </svg>
+                </div>
+                <h3>GUARANTEE</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+
+            <!-- 2-kartochka: SERVICE -->
+            <div class="why-card">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 17h16"></path>
+                        <path d="M4 14l2-8 6 5 6-5 2 8H4z"></path>
+                    </svg>
+                </div>
+                <h3>SERVICE</h3>
+                <p>Nunc vulputate libero et velit interdum, ac aliquet odio.</p>
+            </div>
+
+            <!-- 3-kartochka: EXPERIENCE -->
+            <div class="why-card">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="6" r="2"></circle>
+                        <path d="M10.5 7.5L6 19"></path>
+                        <path d="M13.5 7.5L18 19"></path>
+                        <path d="M8 14h8"></path>
+                        <path d="M12 12v3"></path>
+                    </svg>
+                </div>
+                <h3>EXPERIENCE</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             </div>
         </div>
     </section>
 
-    <!-- 3. Matsuri Gion Section -->
-    <section id="matsuri" class="matsuri-section">
-        <div class="container">
-            <div class="matsuri-panel">
-                <div class="matsuri-left">
-                    <div class="matsuri-brand">
-                        <span class="matsuri-red-dot" aria-hidden="true"></span>
-                        <div>
-                            <h2>MATSURI</h2>
-                            <div class="matsuri-sub-row">
-                                <span>GION</span>
-                                <small>IT'S TIME TO GO!</small>
-                            </div>
-                        </div>
+    <!-- 5. Have an Adventure Today bo'limi -->
+    <section class="adventure-section">
+        <h2 class="adventure-title">Have an Adventure Today</h2>
+
+        <div class="adventure-grid">
+            <!-- Chap tarafdagi katta kartochka: Canal Cruise -->
+            <div class="adv-card adv-large">
+                <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=900&q=80" alt="Canal Cruise Venice">
+                <div class="adv-overlay">
+                    <div class="adv-text-box">
+                        <h3>Canal Cruise</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit</p>
                     </div>
-
-                    <p class="matsuri-desc">
-                        The festival in Kyoto originated in 869 as a ritual to appease the gods and stop an epidemic that had spread throughout the city.
-                    </p>
-
-                    <div class="matsuri-quote">会很有趣的。</div>
-
-                    <a href="#contacts" class="ticket-link">
-                        <span>купить билет</span>
-                        <span class="ticket-line" aria-hidden="true"></span>
-                        <span class="ticket-dot" aria-hidden="true"></span>
+                    <a href="#" class="adv-arrow-btn" aria-label="Explore Canal Cruise">
+                        <i class="fas fa-chevron-right"></i>
                     </a>
                 </div>
+            </div>
 
-                <div class="matsuri-right">
-                    <div class="matsuri-photo">
-                        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=800&q=80" alt="Matsuri evening lanterns">
+            <!-- O'ng tarafdagi 4 ta kichik kartochka -->
+            <div class="adv-right-grid">
+                <!-- 1. Sailing -->
+                <div class="adv-card">
+                    <img src="https://images.unsplash.com/photo-1500514966906-fe245eea9344?auto=format&fit=crop&w=700&q=80" alt="Sailing">
+                    <div class="adv-overlay">
+                        <div class="adv-text-box">
+                            <h3>Sailing</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit</p>
+                        </div>
+                        <a href="#" class="adv-arrow-btn" aria-label="Explore Sailing">
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
                     </div>
-                    <div class="matsuri-photo">
-                        <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=800&q=80" alt="Matsuri festival parade">
+                </div>
+
+                <!-- 2. Camping -->
+                <div class="adv-card">
+                    <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=700&q=80" alt="Camping Fire">
+                    <div class="adv-overlay">
+                        <div class="adv-text-box">
+                            <h3>Camping</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit</p>
+                        </div>
+                        <a href="#" class="adv-arrow-btn" aria-label="Explore Camping">
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Hiking -->
+                <div class="adv-card">
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=80" alt="Hiking Mountains">
+                    <div class="adv-overlay">
+                        <div class="adv-text-box">
+                            <h3>Hiking</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit</p>
+                        </div>
+                        <a href="#" class="adv-arrow-btn" aria-label="Explore Hiking">
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Scuba Diving -->
+                <div class="adv-card">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=80" alt="Scuba Diving">
+                    <div class="adv-overlay">
+                        <div class="adv-text-box">
+                            <h3>Scuba Diving</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit</p>
+                        </div>
+                        <a href="#" class="adv-arrow-btn" aria-label="Explore Scuba Diving">
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. Travel and Inspire Section -->
-    <section id="inspire" class="inspire-section">
-        <div class="container">
-            <div class="inspire-layout">
-                <div class="inspire-left">
-                    <h2>TRAVEL AND<br>INSPIRE YOUR<br>LIFE</h2>
+    <!-- 6. Newsletter va Award Winning bo'limi -->
+    <section class="newsletter-awards-section">
+        <div class="na-container">
+            
+            <!-- Chap taraf: Newsletter obuna bloki -->
+            <div class="newsletter-box">
+                <h2>NEWSLETTER</h2>
+                <p>Lorem ipsum dolor sit amet, consec adipiscing elit. Nunc vulputate</p>
+                
+                <form class="newsletter-form">
+                    <input type="text" placeholder="Your Name" aria-label="Name" required>
+                    <input type="email" placeholder="Your Email" aria-label="Email" required>
+                    <button type="submit">SUBSCRIBE</button>
+                </form>
+            </div>
 
-                    <button type="button" id="inspireVideoBtn" class="watch-video-btn">
-                        <span class="play-circle"><i class="fas fa-play"></i></span>
-                        <span>смотреть видео</span>
-                    </button>
+            <!-- O'ng taraf: Award Winning bo'limi (Shaffof/prozrachen fon bilan) -->
+            <div class="awards-box">
+                <h2 class="awards-title">Award Winning</h2>
+                <p class="awards-subtitle">Lorem ipsum dolor sit amet, consec adipiscing elit. Nunc vulputate</p>
 
-                    <div id="gallery" class="inspire-thumbs">
-                        <img src="https://images.unsplash.com/photo-1578637387939-43a52563008c?auto=format&fit=crop&w=400&q=80" alt="Nature wildlife">
-                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=400&q=80" alt="Travel moments">
+                <div class="awards-grid">
+                    <!-- 1. Attractions -->
+                    <div class="award-item">
+                        <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=300&q=80" alt="Attractions">
+                        <div class="award-info">
+                            <h4>Attractions</h4>
+                            <span>Top 10 Attractions</span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="inspire-right">
-                    <div class="deer-frame">
-                        <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80" alt="Nara park scenery">
+                    <!-- 2. Hotels -->
+                    <div class="award-item">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=300&q=80" alt="Hotels">
+                        <div class="award-info">
+                            <h4>Hotels</h4>
+                            <span>Top 10 Hotels</span>
+                        </div>
+                    </div>
+
+                    <!-- 3. Resorts -->
+                    <div class="award-item">
+                        <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=300&q=80" alt="Resorts">
+                        <div class="award-info">
+                            <h4>Resorts</h4>
+                            <span>Top 5 Resorts</span>
+                        </div>
+                    </div>
+
+                    <!-- 4. Landmarks -->
+                    <div class="award-item">
+                        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=300&q=80" alt="Landmarks">
+                        <div class="award-info">
+                            <h4>Landmarks</h4>
+                            <span>Top 10 Landmarks</span>
+                        </div>
+                    </div>
+
+                    <!-- 5. Beaches -->
+                    <div class="award-item">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&q=80" alt="Beaches">
+                        <div class="award-info">
+                            <h4>Beaches</h4>
+                            <span>Top 10 Beaches</span>
+                        </div>
+                    </div>
+
+                    <!-- 6. Islands -->
+                    <div class="award-item">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=300&q=80" alt="Islands">
+                        <div class="award-info">
+                            <h4>Islands</h4>
+                            <span>Top 10 Islands</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Video Modal -->
-        <div id="videoModal" class="video-modal" aria-hidden="true">
-            <div class="video-modal-content">
-                <button type="button" id="closeVideoModal" class="close-modal-btn" aria-label="Close Video">&times;</button>
-                <video id="inspirePlayer" controls playsinline>
-                    <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-city-traffic-by-the-sea-41566-large.mp4" type="video/mp4">
-                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
-                </video>
-            </div>
         </div>
     </section>
 
-    <!-- 5. Footer -->
-    <footer id="contacts" class="site-footer">
-        <div class="container footer-inner">
-            <a href="#contacts" class="footer-contact-link">Связаться со<br>МНОЙ</a>
-
-            <div class="footer-right">
-                <a href="#" class="tg-circle-btn" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
-                <div class="footer-legal">
-                    <a href="#">публичная оферта</a>
-                    <a href="#">политика конфиденциальности</a>
+    <!-- 7. CTA va Footer bo'limi -->
+    <footer class="site-footer">
+        
+        <!-- Yuqori qism: Looking for an experience? -->
+        <div class="cta-banner">
+            <div class="cta-content">
+                <h2>Looking for an experience?</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit dolor sit amet.</p>
+                <div class="cta-btn-wrap">
+                    <a href="#" class="cta-btn">VIEW PACKAGES</a>
                 </div>
             </div>
         </div>
+
+        <!-- Pastki asosiy Footer qismi -->
+        <div class="footer-bottom">
+            <div class="footer-logo">
+                <svg class="star-icon" viewBox="0 0 100 95" fill="#0e8c92">
+                    <polygon points="50,0 63,34 100,35 70,57 81,92 50,71 19,92 30,57 0,35 37,34" />
+                </svg>
+                <span class="brand-name">Star Travels</span>
+            </div>
+
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <p class="copyright">Copyright 2023 | StarTravels.com | All Rights Reserved.</p>
+        </div>
+
     </footer>
 
     <script>
-        const videoBtn = document.getElementById('inspireVideoBtn');
-        const videoModal = document.getElementById('videoModal');
-        const closeModalBtn = document.getElementById('closeVideoModal');
-        const player = document.getElementById('inspirePlayer');
+        // Video o'ynatish skripti
+        const playBtn = document.getElementById('playVideoBtn');
+        const video = document.getElementById('realTravelVideo');
 
-        if (videoBtn && videoModal && closeModalBtn && player) {
-            videoBtn.addEventListener('click', () => {
-                videoModal.classList.add('open');
-                videoModal.setAttribute('aria-hidden', 'false');
-                player.play().catch(() => {});
+        if (playBtn && video) {
+            playBtn.addEventListener('click', () => {
+                video.classList.add('active');
+                playBtn.style.display = 'none';
+                video.play();
             });
 
-            const closeModal = () => {
-                videoModal.classList.remove('open');
-                videoModal.setAttribute('aria-hidden', 'true');
-                player.pause();
-            };
-
-            closeModalBtn.addEventListener('click', closeModal);
-            videoModal.addEventListener('click', (e) => {
-                if (e.target === videoModal) closeModal();
+            video.addEventListener('ended', () => {
+                video.classList.remove('active');
+                playBtn.style.display = 'flex';
             });
         }
+
+        // Qidiruv tablarini almashtirish skripti
+        const tabs = document.querySelectorAll('.search-tabs .tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
     </script>
 
 </body>
